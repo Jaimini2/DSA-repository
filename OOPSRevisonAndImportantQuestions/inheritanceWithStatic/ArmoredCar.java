@@ -2,7 +2,7 @@ package OOPSRevisonAndImportantQuestions.inheritanceWithStatic;
 
 public class ArmoredCar extends Car {
     public static String msg() {
-        return "ArmoredCar";
+        return "Child static  method called from the child class , method hiding  : ArmoredCar";
     }
 
     public static void main(String[] args) {

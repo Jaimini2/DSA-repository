@@ -2,6 +2,6 @@ package OOPSRevisonAndImportantQuestions.inheritanceWithStatic;
 
 public class Car {
     public static String msg() {
-        return "Car";
+        return " Static method  called from the Super class : Car";
     }
 }

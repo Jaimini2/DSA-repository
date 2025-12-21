@@ -125,5 +125,7 @@ public class LambdasExample {
         le.usingFunction();
 
         le.usingUnaryOperatorinAList();
+
+        le.biConsumerExample();
     }
 }
